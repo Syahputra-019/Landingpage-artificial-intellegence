@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intellegence</title>
+    <!-- tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- style css -->
+    <link rel="stylesheet" href="Assets/reset.css">
+    <link rel="stylesheet" href="Assets/style.css">
+    <!-- font 1 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- font 2-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header
+        class="px-4 md:px-6 lg:px-10 xl:px-16 py-3 md:py-4 lg:py-8 yl:py-10 fixed top-0 left-0 right-0 z-50 bg-gray-900">
+        <nav class="navbar flex items-center justify-between flex-wrap">
+            <!-- logo -->
+            <a class="navbar-brand flex justify-between items-center" href="#logo">
+                Voxa
+            </a>
+
+            <!-- btn-toggler mobile -->
+            <button class="lg:hidden navbar-toggler text-white" type="button" id="menu-toggle">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
+                </svg>
+            </button>
+
+            <!-- menu dan btn -->
+            <div class="hidden w-full lg:flex lg:items-center lg:w-auto lg:justify-between" id="navbarNav">
+                <ul class="navbar-nav flex flex-col lg:flex-row items-center gap-3 lg:gap-10 xl:gap-16">
+                    <li class="nav-item">
+                        <a class="flex items-center gap-3" href="#home">
+                            <div class="vector"></div>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="flex items-center gap-3" href="#solution">
+                            <div class="vector"></div>Solution
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="flex items-center gap-3" href="#product">
+                            <div class="vector"></div>Product
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="flex items-center gap-3" href="#pricing">
+                            <div class="vector"></div>Pricing
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="hidden w-full flex flex-row justify-center items-center lg:flex lg:flex-row lg:w-auto lg:items-center gap-4 lg:gap-8 xl:gap-12 mt-4 lg:mt-0"
+                id="menu-buttons">
+                <button class="btn-lets-talk font-normal rounded-lg bg-white py-2 xl:py-3 px-4 xl:px-5">
+                    Get in Touch
+                </button>
+                <button class="rounded-full btn-register-hero align-self-end px-4 py-2">
+                    <svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M7.99932 1.2439C4.29783 1.2439 1.29719 4.12129 1.29719 7.67073C1.29719 11.2202 4.29783 14.0976 7.99932 14.0976C11.7008 14.0976 14.7014 11.2202 14.7014 7.67073C14.7014 4.12129 11.7008 1.2439 7.99932 1.2439ZM0 7.67073C0 3.4343 3.58142 0 7.99932 0C12.4172 0 15.9986 3.4343 15.9986 7.67073C15.9986 11.9072 12.4172 15.3415 7.99932 15.3415C3.58142 15.3415 0 11.9072 0 7.67073Z"
+                            fill="white" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12.729 12.2066C12.9823 11.9637 13.393 11.9637 13.6463 12.2066L17.5378 15.9383C17.7911 16.1812 17.7911 16.575 17.5378 16.8179C17.2845 17.0607 16.8739 17.0607 16.6206 16.8179L12.729 13.0862C12.4757 12.8433 12.4757 12.4495 12.729 12.2066Z"
+                            fill="white" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-20 md:pt-24 lg:pt-24 xl:pt-24">
+        <section class="p-4 md:p-6 lg:p-10 xl:p-16" id="hero">
+            <div class="flex flex-col lg:flex-row xl:flex-row gap-12">
+                <div class="w-full lg:w-1/2 xl:w-1/2 flex flex-col items-start gap-8 lg:my-10 xl:my-12">
+                    <button class="btn-hero rounded-full font-semibold text-sky-100 bg-sky-800 py-2.5 px-5">
+                        Smart Features
+                    </button>
+                    <div>
+                        <h1 class="font-light text-3xl md:text-6xl lg:text-7xl xl:text-8xl text-white uppercase">
+                            Create</h1>
+                        <h1
+                            class="font-medium text-3xl md:text-6xl lg:text-7xl xl:text-8xl text-white uppercase italic">
+                            Engage</h1>
+                        <h1 class="font-light text-3xl md:text-6xl lg:text-7xl xl:text-8xl text-white uppercase">
+                            EXPAND</h1>
+                    </div>
+                    <div class="flex gap-8 mt-10">
+                        <button
+                            class="flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-1 xl:py-2 hover:bg-sky-600">
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                            </svg>
+                            Learn More
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                            </svg>
+                        </button>
+
+                        <button class="flex justify-between items-center gap-3 rounded-lg tect-xl text-white py-2">
+                            <div class="rounded-full flex justify-center items-center w-[40px] h-[40px] bg-[#1D1D1D]">
+                                <svg class="text-sky-500" width="13" height="15" viewBox="0 0 13 15" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12.2571 6.17407C13.2476 6.76337 13.2476 8.23663 12.2571 8.82593L2.22857 14.7926C1.23809 15.3819 -4.99929e-08 14.6453 0 13.4667L5.06178e-07 1.53333C5.56171e-07 0.35473 1.2381 -0.381895 2.22857 0.207406L12.2571 6.17407Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </div>
+                            See How
+                        </button>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2 xl:w-1/2 flex justify-center">
+                    <div>
+                        <svg class="text-sky-500" width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="5.5" cy="5.5" r="5.5" fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="img h-3/4 w-full lg:w-3/4 p-2.5">
+                            <img src="images/hero-img.webp" alt="hero" class="rounded-2xl h-full object-cover">
+                        </div>
+                        <div class="flex flex-row gap-8 md:ml-10 lg:ml-0 mt-[20px] lg:mt-[30px] xl:mt-[50px]">
+                            <div class="flex flex-col items-start lg:items-center gap-2">
+                                <h1 class="font-medium text-xl lg:text-2xl xl:text-3xl text-white">20y</h1>
+                                <p class="font-normal text-white">Years</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2">
+                                <h1 class="font-medium text-xl lg:text-2xl xl:text-3xl text-white">265K+</h1>
+                                <p class="font-normal text-white">Satisfied Clients</p>
+                            </div>
+                            <div class="card-hero-1">
+                                <svg class="block z-0 w-[210px] h-[80px] md:w-[220px] md:h-[80px] lg:w-[220px] lg:h-[90px] xl:w-[313px] xl:h-[120px]"
+                                    viewBox="0 0 313 116" fill="none" preserveAspectRatio="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M3.04033 30.5495C-5.23154 17.2265 4.34973 0 20.0317 0H292.073C303.119 0 312.073 8.95431 312.073 20V96C312.073 107.046 303.119 116 292.073 116H67.218C60.3011 116 53.8751 112.426 50.2266 106.549L3.04033 30.5495Z"
+                                        fill="white" fill-opacity="0.05" />
+                                </svg>
+                            </div>
+                            <div
+                                class="absolute top-[1050px] right-[730px] md:top-[1050px] md:right-[730px] lg:top-[615px] lg:right-[500px] xl:top-[750px] xl:right-[730px]">
+                                <svg width="11" height="11" viewBox="0 0 11 11" fill="none" preserveAspectRatio="none"
+                                    xmlns="http://www.w3.org/2000/svg" class="text-sky-500">
+                                    <circle cx="5.5" cy="5.5" r="5.5" fill="currentColor" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute w-auto h-auto top-[470px] right-[20px] md:top-[560px] md:right-[50px] lg:top-[140px] lg:right-[50px] xl:top-[170px] xl:right-[60px] z-0">
+                        <svg class="block z-0 w-[100px] h-[270px] md:w-[500px] md:h-[505px] lg:w-[290px] lg:h-[480px] xl:w-[428px] xl:h-[570px]"
+                            viewBox="0 0 528 664" fill="none" preserveAspectRatio="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M491.665 218.112C491.665 222.91 493.711 227.48 497.291 230.676L521.576 252.359C525.155 255.555 527.201 260.125 527.201 264.923V646.79C527.201 656.093 519.66 663.634 510.358 663.634H119.897C110.595 663.634 103.054 656.093 103.054 646.79V559.596C103.054 553.299 99.5414 547.528 93.9485 544.635L9.10521 500.751C3.51227 497.858 0 492.087 0 485.79V16.8435C0 7.5411 7.54109 0 16.8435 0H474.822C484.124 0 491.665 7.54109 491.665 16.8435V218.112Z"
+                                fill="white" fill-opacity="0.05" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-4 md:flex-row md:p-6 lg:p-10 xl:p-16" id="about">
+            <div class="flex flex-col lg:flex-row xl:flex-row gap-12">
+                <div class="w-full lg:w-1/2 xl:w-1/2">
+                    <div class="h-full w-full">
+                        <img src="images/about-img.webp" alt="about" class="h-full w-full object-cover rounded-2xl">
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 xl:w-1/2">
+                    <h1 class="font-normal text-3xl md:text-5xl text-white">Building a Brighter Future with AI</h1>
+                    <div class="mt-[40px] py-[60px] px-[10px] 
+                                md:mt-[40px] md:py-[60px] md:px-[10px] md:max-w-3xl md:mx-auto
+                                lg:mt-[40px] lg:px-[30px] lg:max-w-5xl 
+                                xl:mt-[40px] xl:px-[50px] xl:max-w-6xl 
+                                card-about">
+                        <h2 class="font-medium text-2xl md:text-3xl text-white mt-[10px]">Designing a Wiser Future
+                            with AI</h2>
+                        <p class="font-normal text-base text-white my-8">
+                            Using smart IT solutions, we help companies increase efficiency, enhance performance, and
+                            achieve strategic growth in a fast-paced tech world.
+                        </p>
+                        <button
+                            class="z-10 flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                            </svg>
+                            Find Out More
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                            </svg>
+                        </button>
+                        <div class="flex flex-row justify-end gap-4 md:gap-8 mt-[40px] lg:mt-[80px]">
+                            <div class="flex flex-col items-center gap-2">
+                                <h1 class="font-medium text-2xl md:text-3xl text-white">33.0K+</h1>
+                                <p class="font-normal text-white">provide</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-2">
+                                <h1 class="font-medium text-2xl md:text-3xl text-white">980K+</h1>
+                                <p class="font-normal text-white">streamline</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-4 md:flex-row md:p-6 lg:p-10 xl:p-16" id="why">
+            <div class="flex gap-12 mb-10 lg:mb-12 xl:mb-16">
+                <div class="flex flex-col-reverse lg:flex-row xl:flex-row justify-between items-center gap-4 lg:gap-0">
+                    <div class="w-full lg:w-1/4 xl:w-1/4">
+                        <p class="font-normal text-base text-white">
+                            We ensure your technology operates flawlessly, letting you concentrate on business growth.
+                        </p>
+                    </div>
+                    <div class="w-full lg:w-1/2 xl:w-1/2">
+                        <h1 class="font-normal text-3xl md:text-5xl text-start lg:text-end text-white">The Future
+                            is Powered by Smart AI</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="flex">
+                <div class="grid grid-cols-1 md:grid-cols-3 w-full justify-between gap-6 lg:gap-7">
+                    <div class="p-4 lg:p-6 rounded-3xl card">
+                        <div class="flex justify-end mb-8 lg:mb-10 md:mt-10 lg:mt-0">
+                            <button
+                                class="flex justify-between items-center gap-2 lg:gap-3 rounded-lg text-sm lg:text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                                Learn More
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="relative w-full h-40">
+                            <img src="images/why-img.webp" alt="why" class="w-full h-full rounded-lg object-cover">
+                            <div class="absolute inset-0 bg-black/35"></div>
+                            <div class="absolute z-3 bottom-3 left-3">
+                                <button
+                                    class="bg-white/10 py-2 px-3 text-white font-medium border border-white rounded-xl">
+                                    Healthcare
+                                </button>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-normal text-2xl text-white mt-6">
+                                Revolutionizing <br class="hidden md:block"> Diagnostics with AI
+                            </h3>
+                            <p class="font-normal text-base text-white my-8">
+                                AI reduced diagnostic errors by 30% and accelerated reporting, enhancing medical precision.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-4 lg:p-6 rounded-3xl card">
+                        <div class="flex justify-end mb-8 lg:mb-10 md:mt-10 lg:mt-0">
+                            <button
+                                class="flex justify-between items-center gap-2 lg:gap-3 rounded-lg text-sm lg:text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                                Learn More
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="relative w-full h-40">
+                            <img src="images/why-img-2.webp" alt="Contoh" class="w-full h-full rounded-lg object-cover">
+                            <div class="absolute inset-0 bg-black/35"></div>
+                            <div class="absolute z-3 bottom-3 left-3">
+                                <button
+                                    class="bg-white/10 py-2 px-3 text-white font-medium border border-white rounded-xl">
+                                    Evolved
+                                </button>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-normal text-2xl text-white mt-6">
+                                Boosting Sales <br class="hidden md:block"> with AI
+                            </h3>
+                            <p class="font-normal text-base text-white my-8">
+                                Used predictive analytics and user insights to increase online retail conversions by
+                                25%.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-4 lg:p-6 rounded-3xl card">
+                        <div class="flex justify-end mb-8 lg:mb-10 md:mt-10 lg:mt-0">
+                            <button
+                                class="flex justify-between items-center gap-2 lg:gap-3 rounded-lg text-sm lg:text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                                Learn More
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="relative w-full h-40">
+                            <img src="images/why-img-3.webp" alt="why" class="w-full h-full rounded-lg object-cover">
+                            <div class="absolute inset-0 bg-black/35"></div>
+                            <div class="absolute z-3 bottom-3 left-3">
+                                <button
+                                    class="bg-white/10 py-2 px-3 text-white font-medium border border-white rounded-xl">
+                                    Innovating
+                                </button>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-normal text-2xl text-white mt-6">
+                                AI-Enhanced <br class="hidden md:block"> Precision Diagnostics
+                            </h3>
+                            <p class="font-normal text-base text-white my-8">
+                                AI improves diagnostic accuracy and speed, allowing for earlier detection and better
+                                healthcare choices.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-4 md:flex-row md:p-6 lg:p-10 xl:p-16" id="our">
+            <div class="flex gap-12">
+                <div class="flex flex-col-reverse lg:flex-row justify-between items-center gap-4 lg:gap-0">
+                    <div class="w-full lg:w-1/4 xl:w-1/4">
+                        <p class="font-normal text-base text-white">
+                            Our AI Solutions — combining human creativity with tech for endless possibilities.
+                        </p>
+                    </div>
+                    <div class="w-full lg:w-3/4 xl:w-1/2">
+                        <h1 class="font-normal text-3xl md:text-5xl text-start lg:text-end text-white">
+                            Perfected AI-Powered
+                            Task Management
+                        </h1>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="grid grid-cols-1 lg:grid-cols-3 w-full justify-between gap-6 lg:gap-12 xl:gap-16 mt-10 lg:mt-12 xl:mt-16">
+                <div class="flex flex-col gap-4 lg:gap-6 xl:gap-8">
+                    <div class="p-4 rounded-2xl flex gap-4 lg:gap-8 items-center bg-gray-800">
+                        <div class="p-2 rounded-2xl flex justify-center items-center bg-sky-500">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <mask id="mask0_67_22" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0"
+                                    width="32" height="32">
+                                    <rect width="31.05" height="31.05" fill="#D9D9D9" />
+                                </mask>
+                                <g mask="url(#mask0_67_22)">
+                                    <path
+                                        d="M15.525 18.1127L12.9375 15.5252L15.525 12.9377L18.1124 15.5252L15.525 18.1127ZM12.7757 10.5119L9.54136 7.27754L15.525 1.29395L21.5085 7.27754L18.2742 10.5119L15.525 7.76269L12.7757 10.5119ZM7.27729 21.5088L1.2937 15.5252L7.27729 9.5416L10.5117 12.776L7.76245 15.5252L10.5117 18.2744L7.27729 21.5088ZM23.7726 21.5088L20.5382 18.2744L23.2875 15.5252L20.5382 12.776L23.7726 9.5416L29.7562 15.5252L23.7726 21.5088ZM15.525 29.7564L9.54136 23.7729L12.7757 20.5385L15.525 23.2877L18.2742 20.5385L21.5085 23.7729L15.525 29.7564Z"
+                                        fill="white" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <h3 class="font-semibold text-2xl text-white mb-2">AI-driven</h3>
+                            <p class="font-normal text-white">
+                                An AI engine that organizes tasks by urgency, impact, and context.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-2xl flex gap-4 lg:gap-8 items-center bg-gray-800">
+                        <div class="p-2 rounded-2xl flex justify-center items-center bg-sky-500">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <mask id="mask0_67_100" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0"
+                                    width="32" height="32">
+                                    <rect width="31.05" height="31.05" fill="#D9D9D9" />
+                                </mask>
+                                <g mask="url(#mask0_67_100)">
+                                    <path
+                                        d="M11.6437 28.4629C10.393 28.4629 9.21787 28.2257 8.11818 27.7513C7.0185 27.277 6.05896 26.6301 5.23959 25.8107C4.42021 24.9913 3.77334 24.0318 3.29896 22.9321C2.82459 21.8324 2.5874 20.6573 2.5874 19.4066C2.5874 17.6601 3.04021 16.0645 3.94584 14.6198C4.85146 13.1751 6.0374 12.0754 7.50365 11.3207C7.9349 10.4798 8.46857 9.74125 9.10467 9.10516C9.74076 8.46906 10.4793 7.93539 11.3202 7.50414C12.0318 6.03789 13.1207 4.85195 14.5869 3.94633C16.0532 3.0407 17.6596 2.58789 19.4062 2.58789C20.6568 2.58789 21.8319 2.82508 22.9316 3.29945C24.0313 3.77383 24.9908 4.4207 25.8102 5.24008C26.6296 6.05945 27.2765 7.01898 27.7508 8.11867C28.2252 9.21836 28.4624 10.3935 28.4624 11.6441C28.4624 13.477 28.0096 15.0941 27.104 16.4957C26.1983 17.8973 25.0124 18.9754 23.5462 19.7301C23.1149 20.571 22.5812 21.3095 21.9451 21.9456C21.309 22.5817 20.5705 23.1154 19.7296 23.5466C18.9749 25.0129 17.8752 26.1988 16.4305 27.1045C14.9858 28.0101 13.3902 28.4629 11.6437 28.4629ZM11.6437 25.8754C12.3552 25.8754 13.0398 25.7676 13.6975 25.552C14.3551 25.3363 14.9643 25.0129 15.5249 24.5816C14.2743 24.5816 13.0991 24.3445 11.9994 23.8701C10.8997 23.3957 9.94021 22.7488 9.12084 21.9295C8.30146 21.1101 7.65459 20.1505 7.18021 19.0509C6.70584 17.9512 6.46865 16.776 6.46865 15.5254C6.0374 16.086 5.71396 16.6952 5.49834 17.3528C5.28271 18.0105 5.1749 18.6951 5.1749 19.4066C5.1749 20.3123 5.3474 21.1532 5.6924 21.9295C6.0374 22.7057 6.501 23.3849 7.08318 23.9671C7.66537 24.5493 8.34459 25.0129 9.12084 25.3579C9.89709 25.7029 10.738 25.8754 11.6437 25.8754ZM15.5249 21.9941C16.2365 21.9941 16.9319 21.8863 17.6111 21.6707C18.2903 21.4551 18.9102 21.1316 19.4708 20.7004C18.1987 20.7004 17.0127 20.4578 15.913 19.9727C14.8133 19.4875 13.8538 18.8352 13.0344 18.0159C12.2151 17.1965 11.5628 16.237 11.0776 15.1373C10.5925 14.0376 10.3499 12.8516 10.3499 11.5795C9.91865 12.1401 9.59521 12.76 9.37959 13.4392C9.16396 14.1184 9.05615 14.8138 9.05615 15.5254C9.05615 16.431 9.22326 17.272 9.55748 18.0482C9.8917 18.8245 10.3607 19.5037 10.9644 20.0859C11.5466 20.6896 12.2258 21.1586 13.0021 21.4928C13.7783 21.827 14.6193 21.9941 15.5249 21.9941ZM19.4062 18.1129C19.7943 18.1129 20.1662 18.0805 20.522 18.0159C20.8778 17.9512 21.239 17.8541 21.6055 17.7248C22.0799 16.431 22.15 15.1858 21.8158 13.9891C21.4815 12.7923 20.9047 11.7843 20.0854 10.9649C19.266 10.1455 18.2579 9.56875 17.0612 9.23453C15.8645 8.90031 14.6193 8.97039 13.3255 9.44477C13.1962 9.81133 13.0991 10.1725 13.0344 10.5283C12.9697 10.8841 12.9374 11.256 12.9374 11.6441C12.9374 12.5498 13.1045 13.3907 13.4387 14.167C13.7729 14.9432 14.2419 15.6224 14.8457 16.2046C15.4279 16.8084 16.1071 17.2773 16.8833 17.6116C17.6596 17.9458 18.5005 18.1129 19.4062 18.1129ZM24.5812 15.5901C25.0124 15.0295 25.3358 14.4095 25.5515 13.7303C25.7671 13.0511 25.8749 12.3557 25.8749 11.6441C25.8749 10.7385 25.7078 9.89758 25.3736 9.12133C25.0394 8.34508 24.5704 7.66586 23.9666 7.08367C23.3844 6.47992 22.7052 6.01094 21.929 5.67672C21.1527 5.3425 20.3118 5.17539 19.4062 5.17539C18.6515 5.17539 17.9453 5.2832 17.2876 5.49883C16.63 5.71445 16.0208 6.03789 15.4602 6.46914C16.7324 6.46914 17.9183 6.71172 19.018 7.19687C20.1177 7.68203 21.0772 8.3343 21.8966 9.15367C22.716 9.97305 23.3683 10.9326 23.8534 12.0323C24.3386 13.132 24.5812 14.3179 24.5812 15.5901Z"
+                                        fill="white" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <h3 class="font-semibold text-2xl text-white mb-2">Flexible</h3>
+                            <p class="font-normal text-white">
+                                Flexible to-do flows tailored to your goals and workflow.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-2xl flex gap-4 lg:gap-8 items-center bg-gray-800">
+                        <div class="p-2 rounded-2xl flex justify-center items-center bg-sky-500">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <mask id="mask0_67_85" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0"
+                                    width="32" height="32">
+                                    <rect width="31.05" height="31.05" fill="#D9D9D9" />
+                                </mask>
+                                <g mask="url(#mask0_67_85)">
+                                    <path
+                                        d="M15.5251 27.1684C13.9295 27.1684 12.4255 26.8611 11.0131 26.2466C9.6008 25.632 8.36635 24.7965 7.30979 23.7399C6.25322 22.6834 5.41768 21.4489 4.80314 20.0366C4.18861 18.6242 3.88135 17.1202 3.88135 15.5246C3.88135 14.5759 3.98916 13.6541 4.20479 12.7592C4.42041 11.8644 4.73307 11.0234 5.14275 10.2364C5.55244 9.44937 6.04299 8.71625 6.61439 8.03703C7.1858 7.35781 7.82729 6.74867 8.53885 6.20961L17.3363 15.0071L15.5251 16.8184L8.53885 9.83211C7.89197 10.6084 7.38525 11.4762 7.01869 12.4358C6.65213 13.3953 6.46885 14.4249 6.46885 15.5246C6.46885 18.0259 7.35291 20.1605 9.12104 21.9287C10.8892 23.6968 13.0238 24.5809 15.5251 24.5809C18.0263 24.5809 20.161 23.6968 21.9292 21.9287C23.6973 20.1605 24.5813 18.0259 24.5813 15.5246C24.5813 13.2174 23.8428 11.2283 22.3658 9.55719C20.8888 7.88609 19.0398 6.89961 16.8188 6.59773V9.05586H14.2313V3.88086H15.5251C17.1207 3.88086 18.6247 4.18813 20.0371 4.80266C21.4494 5.41719 22.6838 6.25273 23.7404 7.3093C24.797 8.36586 25.6325 9.60031 26.247 11.0127C26.8616 12.425 27.1688 13.929 27.1688 15.5246C27.1688 17.1202 26.8616 18.6242 26.247 20.0366C25.6325 21.4489 24.797 22.6834 23.7404 23.7399C22.6838 24.7965 21.4494 25.632 20.0371 26.2466C18.6247 26.8611 17.1207 27.1684 15.5251 27.1684ZM9.05635 16.8184C8.68979 16.8184 8.38252 16.6944 8.13455 16.4464C7.88658 16.1984 7.7626 15.8912 7.7626 15.5246C7.7626 15.158 7.88658 14.8508 8.13455 14.6028C8.38252 14.3548 8.68979 14.2309 9.05635 14.2309C9.42291 14.2309 9.73018 14.3548 9.97814 14.6028C10.2261 14.8508 10.3501 15.158 10.3501 15.5246C10.3501 15.8912 10.2261 16.1984 9.97814 16.4464C9.73018 16.6944 9.42291 16.8184 9.05635 16.8184ZM15.5251 23.2871C15.1585 23.2871 14.8513 23.1631 14.6033 22.9152C14.3553 22.6672 14.2313 22.3599 14.2313 21.9934C14.2313 21.6268 14.3553 21.3195 14.6033 21.0716C14.8513 20.8236 15.1585 20.6996 15.5251 20.6996C15.8917 20.6996 16.1989 20.8236 16.4469 21.0716C16.6949 21.3195 16.8188 21.6268 16.8188 21.9934C16.8188 22.3599 16.6949 22.6672 16.4469 22.9152C16.1989 23.1631 15.8917 23.2871 15.5251 23.2871ZM21.9938 16.8184C21.6273 16.8184 21.32 16.6944 21.0721 16.4464C20.8241 16.1984 20.7001 15.8912 20.7001 15.5246C20.7001 15.158 20.8241 14.8508 21.0721 14.6028C21.32 14.3548 21.6273 14.2309 21.9938 14.2309C22.3604 14.2309 22.6677 14.3548 22.9156 14.6028C23.1636 14.8508 23.2876 15.158 23.2876 15.5246C23.2876 15.8912 23.1636 16.1984 22.9156 16.4464C22.6677 16.6944 22.3604 16.8184 21.9938 16.8184Z"
+                                        fill="white" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <h3 class="font-semibold text-2xl text-white mb-2">Insights and analytics</h3>
+                            <p class="font-normal text-white">
+                                Analytics and insights to monitor progress and enhance planning.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 py-8 lg:mt-40 xl:mt-16 rounded-2xl flex flex-col bg-gray-800">
+                    <h1 class="font-semibold text-2xl text-white mb-14">03/</h1>
+                    <h2 class="font-medium text-xl md:text-2xl text-sky-500 mb-2">OptiFlow</h2>
+                    <h3 class="font-medium text-2xl md:text-3xl text-white mb-12">Streamline Workflows with AI</h3>
+                    <div class="flex">
+                        <button
+                            class="flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                            </svg>
+                            Learn More
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="p-8 rounded-2xl h-auto flex flex-col self-end bg-gray-800">
+                    <h1 class="font-medium text-2xl md:text-3xl text-center text-white mb-10">Intelligent AI. <br>
+                        Designed for Growth</h1>
+                    <div class="flex justify-center items-center">
+                        <div
+                            class="-ml-4 w-16 h-16 rounded-2xl border-[5px] border-solid border-sky-500/50 bg-sky-50">
+                        </div>
+                        <div
+                            class="-ml-4 w-16 h-16 rounded-2xl border-[5px] border-solid border-sky-500/50 bg-sky-50">
+                        </div>
+                        <div
+                            class="-ml-4 w-16 h-16 rounded-2xl border-[5px] border-solid border-sky-500/50 bg-sky-50">
+                        </div>
+                        <div
+                            class="-ml-4 w-16 h-16 rounded-2xl border-[5px] border-solid border-sky-500/50 bg-sky-50">
+                        </div>
+                        <div
+                            class="-ml-4 w-16 h-16 rounded-2xl border-[5px] border-solid border-sky-500/50 bg-sky-50">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-4 md:flex-row md:p-6 lg:p-10 xl:p-16" id="industry">
+            <div class="flex gap-12 mb-10 lg:mb-12 xl:mb-16">
+                <div class="flex flex-col lg:flex-row justify-between items-center gap-4 lg:gap-0">
+                    <div class="w-full lg:w-1/2 xl:w-1/2">
+                        <h1 class="font-normal text-3xl md:text-5xl text-start text-white">Harness the Power of
+                            Cybernetics</h1>
+                    </div>
+                    <div class="w-full lg:w-1/3 xl:w-1/3">
+                        <p class="font-normal text-base text-white">
+                            Enter the future with Vanta, where human potential and tech innovation merge.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 w-full justify-between gap-8 lg:gap-16">
+                <div class="p-4 gap-4 lg:p-8 lg:gap-8 flex flex-col justify-center items-center rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="45" height="45" viewBox="0 0 45 45" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0_67_166" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0"
+                                width="45" height="45">
+                                <rect width="44.86" height="44.86" rx="20" fill="currentColor" />
+                            </mask>
+                            <g mask="url(#mask0_67_166)">
+                                <path
+                                    d="M13.8316 32.2431C12.5232 33.3334 11.1602 33.8319 9.74277 33.7384C8.32532 33.6449 7.087 33.1621 6.0278 32.2898C4.96861 31.4175 4.2443 30.2727 3.85489 28.8552C3.46548 27.4377 3.72249 25.9814 4.62593 24.486L6.52052 21.3536C7.45241 19.8129 7.04772 17.846 6.28481 16.215C5.8331 15.2492 5.60724 14.2056 5.60724 13.0841C5.60724 11.028 6.33933 9.26788 7.80351 7.80369C9.26769 6.33951 11.0278 5.60742 13.0839 5.60742C15.14 5.60742 16.9001 6.33951 18.3643 7.80369C19.8285 9.26788 20.5606 11.028 20.5606 13.0841C20.5606 15.1402 19.8285 16.9003 18.3643 18.3645C16.9001 19.8287 15.14 20.5608 13.0839 20.5608C12.8035 20.5608 12.5232 20.5452 12.2428 20.514C11.7667 20.4611 11.2811 20.6563 11.037 21.0684L7.85024 26.4486C7.50756 27.0094 7.39852 27.5624 7.52314 28.1075C7.64775 28.6527 7.91255 29.0966 8.31753 29.4393C8.72252 29.782 9.20539 29.9767 9.76614 30.0234C10.3269 30.0702 10.8721 29.8755 11.4017 29.4393L31.0279 12.5701C32.3363 11.4797 33.7071 10.9891 35.1401 11.0981C36.5731 11.2071 37.8192 11.6978 38.8784 12.5701C39.9376 13.4424 40.6541 14.5872 41.028 16.0047C41.4018 17.4221 41.137 18.8785 40.2336 20.3739L38.339 23.5062C37.4071 25.047 37.8118 27.0139 38.5747 28.6449C39.0264 29.6107 39.2523 30.6543 39.2523 31.7758C39.2523 33.8319 38.5202 35.592 37.056 37.0562C35.5918 38.5204 33.8317 39.2524 31.7756 39.2524C29.7195 39.2524 27.9594 38.5204 26.4952 37.0562C25.031 35.592 24.2989 33.8319 24.2989 31.7758C24.2989 29.7197 25.031 27.9596 26.4952 26.4954C27.9594 25.0312 29.7195 24.2991 31.7756 24.2991C32.056 24.2991 32.3286 24.3147 32.5934 24.3458C33.056 24.4003 33.5282 24.213 33.7679 23.8136L37.0093 18.4112C37.3519 17.8505 37.461 17.2975 37.3364 16.7523C37.2118 16.2072 36.947 15.7632 36.542 15.4206C36.137 15.0779 35.6541 14.8832 35.0934 14.8364C34.5326 14.7897 33.9874 14.9844 33.4578 15.4206L13.8316 32.2431ZM13.0839 16.8224C14.112 16.8224 14.992 16.4564 15.7241 15.7243C16.4562 14.9922 16.8222 14.1121 16.8222 13.0841C16.8222 12.0561 16.4562 11.176 15.7241 10.4439C14.992 9.7118 14.112 9.34576 13.0839 9.34576C12.0559 9.34576 11.1758 9.7118 10.4437 10.4439C9.71162 11.176 9.34557 12.0561 9.34557 13.0841C9.34557 14.1121 9.71162 14.9922 10.4437 15.7243C11.1758 16.4564 12.0559 16.8224 13.0839 16.8224ZM31.7756 35.5141C32.8036 35.5141 33.6837 35.1481 34.4158 34.416C35.1479 33.6839 35.5139 32.8038 35.5139 31.7758C35.5139 30.7477 35.1479 29.8677 34.4158 29.1356C33.6837 28.4035 32.8036 28.0374 31.7756 28.0374C30.7476 28.0374 29.8675 28.4035 29.1354 29.1356C28.4033 29.8677 28.0373 30.7477 28.0373 31.7758C28.0373 32.8038 28.4033 33.6839 29.1354 34.416C29.8675 35.1481 30.7476 35.5141 31.7756 35.5141Z"
+                                    fill="currentColor" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-center text-white">AI-Powered Integration & Automation</h3>
+                    <p class="text-center text-white">
+                        Step into the future with Vanta, where the boundaries between human
+                    </p>
+                    <div class="flex">
+                        <button
+                            class="flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                            </svg>
+                            Learn More
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 gap-4 lg:p-8 lg:gap-8 flex flex-col justify-center items-center rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="45" height="45" viewBox="0 0 45 45" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0_67_218" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0"
+                                width="45" height="45">
+                                <rect width="44.86" height="44.86" fill="#D9D9D9" />
+                            </mask>
+                            <g mask="url(#mask0_67_218)">
+                                <path
+                                    d="M22.4304 41.1216C19.8448 41.1216 17.4148 40.631 15.1407 39.6497C12.8665 38.6684 10.8883 37.3366 9.20609 35.6543C7.52383 33.9721 6.19205 31.9939 5.21074 29.7197C4.22943 27.4456 3.73877 25.0156 3.73877 22.43C3.73877 19.8443 4.22943 17.4144 5.21074 15.1402C6.19205 12.8661 7.52383 10.8878 9.20609 9.2056C10.8883 7.52335 12.8665 6.19156 15.1407 5.21025C17.4148 4.22894 19.8448 3.73828 22.4304 3.73828C25.0161 3.73828 27.4461 4.22894 29.7202 5.21025C31.9944 6.19156 33.9726 7.52335 35.6548 9.2056C37.3371 10.8878 38.6688 12.8661 39.6502 15.1402C40.6315 17.4144 41.1221 19.8443 41.1221 22.43C41.1221 25.0156 40.6315 27.4456 39.6502 29.7197C38.6688 31.9939 37.3371 33.9721 35.6548 35.6543C33.9726 37.3366 31.9944 38.6684 29.7202 39.6497C27.4461 40.631 25.0161 41.1216 22.4304 41.1216ZM22.4304 37.3833C26.6049 37.3833 30.1408 35.9347 33.038 33.0375C35.9352 30.1403 37.3838 26.6044 37.3838 22.43H22.4304V7.47662C18.256 7.47662 14.7201 8.92522 11.8229 11.8224C8.92571 14.7196 7.47711 18.2555 7.47711 22.43C7.47711 26.6044 8.92571 30.1403 11.8229 33.0375C14.7201 35.9347 18.256 37.3833 22.4304 37.3833Z"
+                                    fill="currentColor" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-center text-white">Automated Robotic Processes</h3>
+                    <p class="text-center text-white">
+                        Streamline business workflows with RPA solutions that reduce manual
+                    </p>
+                    <div class="flex">
+                        <button
+                            class="flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                            </svg>
+                            Learn More
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-4 gap-4 lg:p-8 lg:gap-8 flex flex-col justify-center items-center rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="45" height="45" viewBox="0 0 45 45" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9.1963 21.4954L8.63555 18.6916C8.26171 18.5359 7.91124 18.3723 7.58414 18.201C7.25703 18.0296 6.92214 17.8194 6.57946 17.5701L3.86917 18.4113L2 15.2337L4.14954 13.3645C4.08724 12.9595 4.05608 12.5545 4.05608 12.1496C4.05608 11.7446 4.08724 11.3396 4.14954 10.9346L2 9.06542L3.86917 5.88784L6.57946 6.72896C6.92214 6.47974 7.25703 6.26946 7.58414 6.09812C7.91124 5.92678 8.26171 5.76323 8.63555 5.60746L9.1963 2.80371H12.9346L13.4954 5.60746C13.8692 5.76323 14.2197 5.92678 14.5468 6.09812C14.8739 6.26946 15.2088 6.47974 15.5515 6.72896L18.2618 5.88784L20.1309 9.06542L17.9814 10.9346C18.0437 11.3396 18.0748 11.7446 18.0748 12.1496C18.0748 12.5545 18.0437 12.9595 17.9814 13.3645L20.1309 15.2337L18.2618 18.4113L15.5515 17.5701C15.2088 17.8194 14.8739 18.0296 14.5468 18.201C14.2197 18.3723 13.8692 18.5359 13.4954 18.6916L12.9346 21.4954H9.1963ZM11.0655 15.8879C12.0935 15.8879 12.9736 15.5218 13.7057 14.7898C14.4378 14.0577 14.8038 13.1776 14.8038 12.1496C14.8038 11.1215 14.4378 10.2414 13.7057 9.50935C12.9736 8.77726 12.0935 8.41121 11.0655 8.41121C10.0374 8.41121 9.15735 8.77726 8.42526 9.50935C7.69317 10.2414 7.32713 11.1215 7.32713 12.1496C7.32713 13.1776 7.69317 14.0577 8.42526 14.7898C9.15735 15.5218 10.0374 15.8879 11.0655 15.8879ZM25.9253 42.0562L25.0842 38.131C24.5546 37.9441 24.064 37.7182 23.6123 37.4534C23.1605 37.1886 22.7166 36.8849 22.2805 36.5422L18.5421 37.7572L15.9253 33.2712L18.916 30.6543C18.8537 30.0936 18.8225 29.5328 18.8225 28.9721C18.8225 28.4113 18.8537 27.8506 18.916 27.2898L15.9253 24.673L18.5421 20.187L22.2805 21.4019C22.7166 21.0592 23.1605 20.7555 23.6123 20.4907C24.064 20.2259 24.5546 20.0001 25.0842 19.8131L25.9253 15.8879H31.159L32.0001 19.8131C32.5297 20.0001 33.0204 20.2259 33.4721 20.4907C33.9238 20.7555 34.3678 21.0592 34.8039 21.4019L38.5422 20.187L41.1591 24.673L38.1684 27.2898C38.2307 27.8506 38.2619 28.4113 38.2619 28.9721C38.2619 29.5328 38.2307 30.0936 38.1684 30.6543L41.1591 33.2712L38.5422 37.7572L34.8039 36.5422C34.3678 36.8849 33.9238 37.1886 33.4721 37.4534C33.0204 37.7182 32.5297 37.9441 32.0001 38.131L31.159 42.0562H25.9253ZM28.5422 34.5796C30.0998 34.5796 31.4238 34.0344 32.5142 32.944C33.6045 31.8537 34.1497 30.5297 34.1497 28.9721C34.1497 27.4144 33.6045 26.0904 32.5142 25.0001C31.4238 23.9097 30.0998 23.3646 28.5422 23.3646C26.9845 23.3646 25.6605 23.9097 24.5702 25.0001C23.4799 26.0904 22.9347 27.4144 22.9347 28.9721C22.9347 30.5297 23.4799 31.8537 24.5702 32.944C25.6605 34.0344 26.9845 34.5796 28.5422 34.5796Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-center text-white">Optimized Machine Interaction</h3>
+                    <p class="text-center text-white">
+                        Improve the way humans interact with machines through intuitive
+                    </p>
+                    <div class="flex">
+                        <button
+                            class="flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                            </svg>
+                            Learn More
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-4 md:flex-row md:p-6 lg:p-10 xl:p-16" id="industry-2">
+            <div class="flex flex-col gap-8 mb-10 lg:mb-12 xl:mb-16">
+                <h1 class="font-normal text-3xl md:text-5xl text-center text-white">Driving Progress Through AI
+                    Innovation</h1>
+                <p class="font-normal text-base text-center text-white">Through collaboration and smart technology use,
+                    AI can drive sustainable change.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 justify-between gap-6 lg:gap-8 xl:gap-10">
+                <div class="p-6 lg:h-[275px] xl:h-[217px] flex flex-col gap-4 rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="33" height="33" viewBox="0 0 33 33" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M21.5974 29.6956V29.0207C21.5974 27.5298 22.8555 26.3218 24.1921 25.6611C25.491 25.0191 26.584 23.9605 26.722 22.7189L26.9966 20.247L29.6962 18.8973L26.3217 13.8355C26.3217 8.02664 21.874 3.25658 16.1983 2.74512M8.77439 22.9415V29.6956M8.77439 22.9415C7.37945 21.9575 6.22069 20.6611 5.3999 19.1541M8.77439 22.9415C9.78762 23.6562 10.9254 24.2061 12.1489 24.5521"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M10.7991 5.39941H8.09949C6.82689 5.39941 6.19059 5.39941 5.79525 5.79476C5.3999 6.19011 5.3999 6.8264 5.3999 8.099V10.7986C5.3999 12.0712 5.3999 12.7075 5.79525 13.1028C6.19059 13.4982 6.82689 13.4982 8.09949 13.4982H10.7991C12.0717 13.4982 12.708 13.4982 13.1033 13.1028C13.4987 12.7075 13.4987 12.0712 13.4987 10.7986V8.099C13.4987 6.8264 13.4987 6.19011 13.1033 5.79476C12.708 5.39941 12.0717 5.39941 10.7991 5.39941Z"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M7.42423 13.4976V16.1972M11.4736 13.4976V16.1972M7.42423 2.69922V5.39881M11.4736 2.69922V5.39881M5.39954 7.4235H2.69995M5.39954 11.4729H2.69995M16.1979 7.4235H13.4983M16.1979 11.4729H13.4983"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white">Virtual Support Services</h3>
+                    <p class="text-white">
+                        AI-powered assistance for user-requested tasks via natural language
+                    </p>
+                </div>
+                <div class="p-6 lg:h-[275px] xl:h-[217px] flex flex-col gap-4 rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="33" height="33" viewBox="0 0 33 33" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M3.37451 11.051C3.51497 8.21678 3.93517 6.44972 5.1922 5.19269C6.44923 3.93566 8.21629 3.51546 11.0505 3.375M29.0206 11.051C28.8801 8.21678 28.4599 6.44972 27.2029 5.19269C25.9459 3.93566 24.1788 3.51546 21.3446 3.375M21.3446 29.0211C24.1788 28.8806 25.9459 28.4604 27.2029 27.2034C28.4599 25.9464 28.8801 24.1793 29.0206 21.3451M11.0505 29.0211C8.21629 28.8806 6.44923 28.4604 5.1922 27.2034C3.93517 25.9464 3.51497 24.1793 3.37451 21.3451"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M3.37451 16.1982H29.0206" stroke="currentColor" stroke-width="1.21481"
+                                stroke-linecap="round" />
+                            <path
+                                d="M8.09863 16.1974C8.09863 11.7246 11.7246 8.09863 16.1974 8.09863C16.1974 10.335 18.0104 12.148 20.2468 12.148C21.1586 12.148 22.0001 11.8466 22.6769 11.338C23.6937 12.6916 24.2962 14.3742 24.2962 16.1974M23.2127 20.2468C21.8124 22.6675 19.1951 24.2962 16.1974 24.2962C13.1997 24.2962 10.5824 22.6675 9.1821 20.2468"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white">Visual Media Analysis</h3>
+                    <p class="text-white">
+                        AI-powered visual analysis identifies objects, faces, and emotions in media
+                    </p>
+                </div>
+                <div class="p-6 lg:h-[275px] xl:h-[217px] flex flex-col gap-4 rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="33" height="33" viewBox="0 0 33 33" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6.74878 7.86609H10.3932M14.8475 7.86609H12.8229M10.3932 7.86609H12.8229M10.3932 7.86609V6.74902M12.8229 7.86609C12.3957 9.39376 11.5011 10.8379 10.48 12.107M7.87682 14.8478C8.70224 14.0888 9.63448 13.1579 10.48 12.107M10.48 12.107C9.95936 11.4966 9.23047 10.509 9.02222 10.0622M10.48 12.107L12.0419 13.7307"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M18.2224 25.6456L19.3472 22.9461M24.9714 25.6456L23.8466 22.9461M19.3472 22.9461L21.5969 17.5469L23.8466 22.9461M19.3472 22.9461H23.8466"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M18.8972 13.4976V10.798C18.8972 6.98019 18.8972 5.07129 17.7112 3.88526C16.5252 2.69922 14.6163 2.69922 10.7985 2.69922C6.98068 2.69922 5.07178 2.69922 3.88574 3.88526C2.69971 5.07129 2.69971 6.98019 2.69971 10.798C2.69971 14.6158 2.69971 16.5247 3.88574 17.7107C5.07178 18.8967 6.98068 18.8967 10.7985 18.8967H13.4981"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round" />
+                            <path
+                                d="M13.4978 21.5968C13.4978 17.779 13.4978 15.8701 14.6838 14.6841C15.8699 13.498 17.7788 13.498 21.5966 13.498C25.4144 13.498 27.3233 13.498 28.5093 14.6841C29.6953 15.8701 29.6953 17.779 29.6953 21.5968C29.6953 25.4146 29.6953 27.3235 28.5093 28.5095C27.3233 29.6956 25.4144 29.6956 21.5966 29.6956C17.7788 29.6956 15.8699 29.6956 14.6838 28.5095C13.4978 27.3235 13.4978 25.4146 13.4978 21.5968Z"
+                                stroke="currentColor" stroke-width="1.21481" />
+                            <path
+                                d="M5.39844 22.2715C5.39844 24.1672 5.39844 25.1151 5.8534 25.796C6.05036 26.0908 6.30345 26.3438 6.59821 26.5408C7.27911 26.9958 8.22698 26.9958 10.1227 26.9958"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M26.9963 10.123C26.9963 8.22731 26.9963 7.27944 26.5414 6.59854C26.3444 6.30378 26.0913 6.05069 25.7966 5.85373C25.1157 5.39877 24.1678 5.39877 22.2721 5.39877"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white">Smart Translation Tool</h3>
+                    <p class="text-white">
+                        Smart translator that learns and improves with each use
+                    </p>
+                </div>
+                <div class="p-6 lg:h-[275px] xl:h-[217px] flex flex-col gap-4 rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="33" height="33" viewBox="0 0 33 33" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M3.37476 11.051C3.51522 8.21678 3.93542 6.44972 5.19245 5.19269C6.44948 3.93566 8.21654 3.51546 11.0507 3.375M29.0208 11.051C28.8804 8.21678 28.4602 6.44972 27.2032 5.19269C25.9461 3.93566 24.1791 3.51546 21.3449 3.375M21.3449 29.0211C24.1791 28.8806 25.9461 28.4604 27.2032 27.2034C28.4602 25.9464 28.8804 24.1793 29.0208 21.3451M11.0507 29.0211C8.21653 28.8806 6.44948 28.4604 5.19245 27.2034C3.93542 25.9464 3.51522 24.1793 3.37476 21.3451"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M16.198 9.44922V22.9472M10.7988 12.1488V20.2476M21.5972 20.2476V12.1488" stroke="currentColor"
+                                stroke-width="1.21481" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white">Voice Command Recognition</h3>
+                    <p class="text-white">
+                        Detects and understands speech, enabling response to voice-based instructions
+                    </p>
+                </div>
+                <div class="p-6 lg:h-[275px] xl:h-[217px] flex flex-col gap-4 rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="33" height="33" viewBox="0 0 33 33" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M28.6831 7.42411C28.124 7.42411 27.6708 6.97086 27.6708 6.41176C27.6708 5.85266 28.124 5.39941 28.6831 5.39941C29.2422 5.39941 29.6955 5.85266 29.6955 6.41176C29.6955 6.97086 29.2422 7.42411 28.6831 7.42411ZM28.6831 7.42411V12.4858C28.6831 13.4277 28.6831 13.8986 28.5669 14.2818C28.3052 15.1446 27.63 15.8198 26.7672 16.0815C26.384 16.1978 25.9131 16.1978 24.9712 16.1978"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                            <path
+                                d="M3.71205 24.9719C4.27116 24.9719 4.7244 25.4251 4.7244 25.9843C4.7244 26.5434 4.27116 26.9966 3.71205 26.9966C3.15295 26.9966 2.69971 26.5434 2.69971 25.9842C2.69971 25.4251 3.15295 24.9719 3.71205 24.9719ZM3.71205 24.9719L3.71205 19.9102C3.71205 18.9683 3.71205 18.4974 3.8283 18.1142C4.09002 17.2514 4.7652 16.5762 5.62799 16.3145C6.0112 16.1982 6.48213 16.1982 7.42399 16.1982"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                            <path
+                                d="M7.42411 3.71254C7.42411 4.27164 6.97086 4.72489 6.41176 4.72489C5.85266 4.72489 5.39941 4.27164 5.39941 3.71254C5.39941 3.15344 5.85266 2.7002 6.41176 2.7002C6.97086 2.7002 7.42411 3.15344 7.42411 3.71254ZM7.42411 3.71254L12.4858 3.71254C13.4277 3.71254 13.8986 3.71254 14.2818 3.82878C15.1446 4.09051 15.8198 4.76569 16.0815 5.62848C16.1978 6.01168 16.1978 6.48261 16.1978 7.42447"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                            <path
+                                d="M24.9712 28.6836C24.9712 28.1245 25.4244 27.6713 25.9835 27.6713C26.5426 27.6713 26.9959 28.1245 26.9959 28.6836C26.9959 29.2427 26.5426 29.696 25.9835 29.696C25.4244 29.696 24.9712 29.2427 24.9712 28.6836ZM24.9712 28.6836L19.9094 28.6836C18.9676 28.6836 18.4967 28.6836 18.1134 28.5674C17.2507 28.3056 16.5755 27.6305 16.3138 26.7677C16.1975 26.3845 16.1975 25.9135 16.1975 24.9717"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                            <path
+                                d="M7.48901 16.134C7.48901 11.9981 7.48901 9.9301 8.77389 8.64522C10.0588 7.36035 12.1267 7.36035 16.2627 7.36035C20.3986 7.36035 22.4666 7.36035 23.7515 8.64522C25.0363 9.9301 25.0363 11.9981 25.0363 16.134C25.0363 20.27 25.0363 22.3379 23.7515 23.6228C22.4666 24.9077 20.3986 24.9077 16.2627 24.9077C12.1267 24.9077 10.0588 24.9077 8.77389 23.6228C7.48901 22.3379 7.48901 20.27 7.48901 16.134Z"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                            <path
+                                d="M16.8727 19.5722L14.9012 13.4697C14.7772 13.086 14.3969 12.8232 13.9655 12.8232C13.5341 12.8232 13.1538 13.086 13.0298 13.4697L11.0582 19.5722M20.247 12.8232V19.5722M11.7851 17.5475H16.1459"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white">Intelligent Learning System</h3>
+                    <p class="text-white">
+                        AI-powered image recognition identifies objects, faces, and emotions within visual content
+                    </p>
+                </div>
+                <div class="p-6 lg:h-[275px] xl:h-[217px] flex flex-col gap-4 rounded-2xl bg-gray-800">
+                    <div>
+                        <svg class="text-sky-500" width="33" height="33" viewBox="0 0 33 33" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M17.9975 5.39844H14.398C12.7012 5.39844 11.8528 5.39844 11.3257 5.92556C10.7986 6.45269 10.7986 7.30109 10.7986 8.99789V12.5973C10.7986 14.2941 10.7986 15.1425 11.3257 15.6697C11.8528 16.1968 12.7012 16.1968 14.398 16.1968H17.9975C19.6943 16.1968 20.5427 16.1968 21.0698 15.6697C21.5969 15.1425 21.5969 14.2941 21.5969 12.5973V8.99789C21.5969 7.30109 21.5969 6.45269 21.0698 5.92556C20.5427 5.39844 19.6943 5.39844 17.9975 5.39844Z"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M14.1739 2.69922V5.39881M18.2233 2.69922V5.39881M10.7994 8.77329H8.09985M10.7994 12.8227H8.09985M24.2974 8.77329H21.5978M24.2974 12.8227H21.5978"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M4.88403 29.5921C5.13208 29.6949 5.44655 29.6949 6.07547 29.6949C6.7044 29.6949 7.01886 29.6949 7.26691 29.5921C7.59765 29.4551 7.86042 29.1924 7.99742 28.8616C8.10016 28.6136 8.10016 28.2991 8.10016 27.6702C8.10016 27.0413 8.10016 26.7268 7.99742 26.4788C7.86042 26.148 7.59765 25.8853 7.26691 25.7483C7.01886 25.6455 6.7044 25.6455 6.07547 25.6455C5.44655 25.6455 5.13208 25.6455 4.88403 25.7483C4.55329 25.8853 4.29052 26.148 4.15353 26.4788C4.05078 26.7268 4.05078 27.0413 4.05078 27.6702C4.05078 28.2991 4.05078 28.6136 4.15353 28.8616C4.29052 29.1924 4.55329 29.4551 4.88403 29.5921Z"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                            <path
+                                d="M15.0073 29.5921C15.2554 29.6949 15.5698 29.6949 16.1988 29.6949C16.8277 29.6949 17.1422 29.6949 17.3902 29.5921C17.7209 29.4551 17.9837 29.1924 18.1207 28.8616C18.2235 28.6136 18.2235 28.2991 18.2235 27.6702C18.2235 27.0413 18.2235 26.7268 18.1207 26.4788C17.9837 26.148 17.7209 25.8853 17.3902 25.7483C17.1422 25.6455 16.8277 25.6455 16.1988 25.6455C15.5698 25.6455 15.2554 25.6455 15.0073 25.7483C14.6766 25.8853 14.4138 26.148 14.2768 26.4788C14.1741 26.7268 14.1741 27.0413 14.1741 27.6702C14.1741 28.2991 14.1741 28.6136 14.2768 28.8616C14.4138 29.1924 14.6766 29.4551 15.0073 29.5921Z"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                            <path d="M16.1982 25.6458V16.1973" stroke="currentColor" stroke-width="1.21481"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M6.07495 25.6462C6.07495 23.7504 6.07495 22.8026 6.52991 22.1217C6.72687 21.8269 6.97996 21.5738 7.27473 21.3768C7.95563 20.9219 8.9035 20.9219 10.7992 20.9219H21.5976C23.4933 20.9219 24.4412 20.9219 25.1221 21.3768C25.4169 21.5738 25.6699 21.8269 25.8669 22.1217C26.3219 22.8026 26.3219 23.7504 26.3219 25.6462"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M25.1306 29.5921C25.3787 29.6949 25.6931 29.6949 26.3221 29.6949C26.951 29.6949 27.2654 29.6949 27.5135 29.5921C27.8442 29.4551 28.107 29.1924 28.244 28.8616C28.3467 28.6136 28.3467 28.2991 28.3467 27.6702C28.3467 27.0413 28.3467 26.7268 28.244 26.4788C28.107 26.148 27.8442 25.8853 27.5135 25.7483C27.2654 25.6455 26.951 25.6455 26.3221 25.6455C25.6931 25.6455 25.3787 25.6455 25.1306 25.7483C24.7999 25.8853 24.5371 26.148 24.4001 26.4788C24.2974 26.7268 24.2974 27.0413 24.2974 27.6702C24.2974 28.2991 24.2974 28.6136 24.4001 28.8616C24.5371 29.1924 24.7999 29.4551 25.1306 29.5921Z"
+                                stroke="currentColor" stroke-width="1.21481" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white">Natural Language Engine</h3>
+                    <p class="text-white">
+                        Generates responses from given data using natural language
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-4 md:flex-row md:p-6 lg:p-10 xl:p-16" id="future">
+            <div class="flex gap-12 mb-10 lg:mb-12 xl:mb-16">
+                <div class="flex flex-col lg:flex-row justify-between items-center gap-4 lg:gap-0">
+                    <div class="w-full lg:w-1/2 xl:w-auto">
+                        <h1 class="font-normal text-3xl md:text-5xl text-start text-white">
+                            Building Tomorrow with Intelligent Systems
+                        </h1>
+                    </div>
+                    <div class="w-full lg:w-1/3 xl:w-1/3">
+                        <p class="font-normal text-base text-white">
+                            Enter the future with Vanta, where human potential and tech innovation merge.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
+                <div class="relative w-full h-[400px] lg:h-[660px]">
+                    <img src="images/img-future.webp" alt="p" class="w-full h-full object-cover rounded-2xl">
+                    <div class="absolute inset-0 bg-black/35"></div>
+                    <div class="absolute z-3 bottom-10 left-10">
+                        <h3 class="text-2xl md:text-3xl font-semibold text-start text-white mb-6">Creative Vision,
+                            Bold Concepts,
+                            Tangible Results</h3>
+                        <div class="flex">
+                            <button
+                                class="flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-2 hover:bg-sky-600">
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                                Learn More
+                                <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z"
+                                        fill="#1D1D1D" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 py-10 rounded-3xl bg-gray-800">
+                    <h3 class="text-2xl lg:text-3xl font-semibold text-start text-white mb-4 lg:mb-6 xl:mb-14">
+                        Boost Your Brand with Our Creative Team
+                    </h3>
+                    <p class="w-1/2 font-normal text-base text-start text-gray-400 mb-4 lg:mb-6 xl:mb-12">
+                        We keep your tech running smoothly, so you can focus on growing your business.
+                    </p>
+                    <div
+                        class="grid grid-cols-2 gap-3 md:gap-4 md:grid-cols-4 xl:grid-cols-4 justify-items-center mb-4 lg:mb-4 xl:mb-10">
+                        <button
+                            class="w-full max-w-[150px] py-2 lg:px-6 xl:px-8 rounded-full border border-white text-white">
+                            Service
+                        </button>
+                        <button
+                            class="w-full max-w-[150px] py-2 lg:px-6 xl:px-8 rounded-full border border-white text-white">
+                            Project
+                        </button>
+                        <button
+                            class="w-full max-w-[150px] py-2 lg:px-6 xl:px-8 rounded-full border border-white text-white">
+                            Brand
+                        </button>
+                        <button
+                            class="w-full max-w-[150px] py-2 lg:px-6 xl:px-8 rounded-full border border-white text-white">
+                            Results
+                        </button>
+                    </div>
+                    <div class="xl:m-4 p-4 rounded-2xl flex flex-col md:flex-row gap-4 md:gap-0 bg-gray-800/50">
+                        <div class="w-full md:w-1/2 lg:py-2 xl:py-4 pr-3">
+                            <button class="py-2 px-3 rounded-full border border-white text-white mb-3">
+                                Service
+                            </button>
+                            <h3 class="font-semibold text-2xl text-white mb-3">
+                                Engage. Deliver
+                            </h3>
+                            <p class="font-normal text-base text-gray-400 mb-3">
+                                Captivating content, from blogs to social
+                            </p>
+                            <div>
+                                <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10.6313 9.5L13.6707 6.5L10.6313 3.5" stroke="#8C8C8C"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                    <path
+                                        d="M0.5 0.5V2.5C0.5 3.56087 0.92696 4.57828 1.68695 5.32843C2.44695 6.07857 3.47772 6.5 4.55251 6.5H13.6707"
+                                        stroke="#8C8C8C" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2">
+                            <img src="images/img-future-2.webp" alt="p" class="rounded-2xl w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="p-4 md:flex-row md:p-6 lg:p-10 xl:p-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-28 xl:gap-36">
+            <div class="w-full">
+                <h1 class="font-normal text-3xl md:text-5xl text-start text-white mb-16">
+                    Let's Create the <br class="hidden lg:block"> Future Together
+                </h1>
+                <form action="#" method="POST" class="space-y-4">
+                    <div class="flex flex-col md:flex-row md:space-x-4 space-y-4 md:space-y-0">
+                        <div class="flex-1">
+                            <label for="name" class="block mb-2 text-white">Your Name:</label>
+                            <input type="text" id="name" name="name"
+                                class="w-full p-3 rounded-lg bg-[#F7F7F7] text-black placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                        </div>
+                        <div class="flex-1">
+                            <label for="email" class="block mb-2 text-white">Your Email:</label>
+                            <input type="email" id="email" name="email"
+                                class="w-full p-3 rounded-lg bg-[#F7F7F7] text-black placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="message" class="block mb-2 text-white">Message:</label>
+                        <textarea id="message" name="message" rows="6"
+                            class="w-full p-3 rounded-lg bg-[#F7F7F7] text-black placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+                    </div>
+
+                    <div class="flex justify-center">
+                        <button
+                            class="flex justify-between items-center gap-3 rounded-lg text-base text-white bg-sky-500 py-2 lg:py-2 xl:py-3 w-full hover:bg-sky-600">
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                            </svg>
+                            Submit
+                            <svg width="4" height="34" viewBox="0 0 4 34" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="w-full self-end flex flex-col gap-10">
+                <div class="flex flex-col md:flex-row justify-between gap-6 md:gap-0">
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-xl md:text-2xl font-semibold text-start text-white">Company</h3>
+                        <div class="flex flex-col gap-3">
+                            <p class="font-normal text-base text-start text-gray-400">Home</p>
+                            <p class="font-normal text-base text-start text-gray-400">About</p>
+                            <p class="font-normal text-base text-start text-gray-400">Service</p>
+                            <p class="font-normal text-base text-start text-gray-400">Testimonial</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-xl md:text-2xl font-semibold text-start text-white">Product</h3>
+                        <div class="flex flex-col gap-3">
+                            <p class="font-normal text-base text-start text-gray-400">New product</p>
+                            <p class="font-normal text-base text-start text-gray-400">Custom card</p>
+                            <p class="font-normal text-base text-start text-gray-400">Printing needs</p>
+                            <p class="font-normal text-base text-start text-gray-400">Interest</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-xl md:text-2xl font-semibold text-start text-white">Legal</h3>
+                        <div class="flex flex-col gap-3">
+                            <p class="font-normal text-base text-start text-gray-400">Terms & Conditions</p>
+                            <p class="font-normal text-base text-start text-gray-400">Privacy policy</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="font-normal text-base text-start text-white w-full md:w-3/4">
+                        Embrace a sustainable future with our solutions. Our expert team provides innovative
+                        strategies to reduce costs and improve efficiency.
+                    </p>
+                </div>
+
+                <div class="flex justify-start">
+                    <button
+                        class="flex justify-between items-center gap-4 rounded-lg text-base text-white bg-sky-500 py-2 lg:py-2 xl:py-3 hover:bg-sky-600">
+                        <svg width="4" height="34" viewBox="0 0 4 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 0C2.20914 0 4 1.79086 4 4V30C4 32.2091 2.20914 34 0 34V0Z" fill="#1D1D1D" />
+                        </svg>
+                        Learn More
+                        <svg width="4" height="34" viewBox="0 0 4 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 4C0 1.79086 1.79086 0 4 0V34C1.79086 34 0 32.2091 0 30V4Z" fill="#1D1D1D" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Assets/script.js"></script>
+</body>
+
+</html>

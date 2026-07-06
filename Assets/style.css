@@ -1,0 +1,122 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    background-color: rgba(17, 11, 5, 1);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar-brand {
+    text-decoration: none;
+    color: rgba(223, 150, 49, 1);
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.navbar-brand:hover {
+    color: rgba(201, 135, 44, 1);
+}
+
+.navbar-brand:active {
+    color: rgba(178, 120, 39, 1);
+}
+
+.navbar-nav li a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.navbar-nav li a:hover {
+    text-decoration: none;
+    color: rgba(223, 150, 49, 1);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.vector {
+    width: 9px;
+    height: 0.5px;
+    background-color: rgba(255, 255, 255, 1);
+    transition: width 0.3s ease-in-out;
+}
+
+.navbar-nav li a:hover .vector {
+    width: 27px;
+    height: 1px;
+    background-color: rgba(245, 222, 191, 1);
+}
+
+.btn-lets-talk {
+    border-left: 4px solid #DF9631;
+}
+
+.btn-lets-talk:hover {
+    border-left: 4px solid #DF9631;
+    background-color: #DBDADA;
+}
+
+.btn-hero {
+    box-shadow: 0px 0px 4.8px 0px rgba(166, 255, 0, 0.37) inset;
+}
+
+.card {
+    background-image: url('data:image/svg+xml;utf8,<svg%20width=\'426\'%20height=\'509\'%20viewBox=\'0%200%20426%20509\'%20fill=\'none\'%20xmlns=\'http://www.w3.org/2000/svg\'><path%20d=\'M0%2073.7959C0%2062.7502%208.95432%2053.7959%2020%2053.7959H176.21C182.239%2053.7959%20187.947%2051.076%20191.744%2046.3929L223.362%207.40295C227.16%202.71994%20232.867%200%20238.896%200H405.385C416.43%200%20425.385%208.95432%20425.385%2020V488.071C425.385%20499.117%20416.43%20508.071%20405.385%20508.071H20C8.95432%20508.071%200%20499.117%200%20488.071V73.7959Z\'%20fill=\'white\'%20fill-opacity=\'0.05\'/></svg>');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.card-about {
+    background-image: url('data:image/svg+xml;utf8,%3Csvg%20width=\'581\'%20height=\'556\'%20viewBox=\'0%200%20581%20556\'%20fill=\'none\'%20preserveAspectRatio=\'none\'%20xmlns=\'http:%2F%2Fwww.w3.org%2F2000%2Fsvg\'>%3Cpath%20d=\'M362.06%2049.3342C364.458%2057.9999%20372.344%2064%20381.335%2064H561C572.046%2064%20581%2072.9543%20581%2084V536C581%20547.046%20572.046%20556%20561%20556H263.19C254.198%20556%20246.312%20550%20243.914%20541.334L235.981%20512.666C233.583%20504%20225.697%20498%20216.706%20498H20C8.95431%20498%200%20489.046%200%20478V20C0%208.95431%208.9543%200%2020%200H333.19C342.182%200%20350.068%206.00015%20352.466%2014.6658L362.06%2049.3342Z\'%20fill=\'white\'%20fill-opacity=\'0.05\'%20%2F>%3C%2Fsvg>');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.card-hero-1 {
+    position: absolute;
+    top: 670px;
+    right: 115px;
+}
+
+@media (min-width: 375px) {
+    .card-hero-1 {
+        top: 690px;
+        right: 170px;
+    }
+}
+
+@media (min-width: 425px) {
+    .card-hero-1 {
+        top: 720px;
+        right: 220px;
+    }
+}
+
+@media (min-width: 768px) {
+    .card-hero-1 {
+        top: 980px;
+        right: 510px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .card-hero-1 {
+        top: 530px;
+        right: 290px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .card-hero-1 {
+        top: 620px;
+        right: 450px;
+    }
+}
